@@ -1,0 +1,54 @@
+# ---------- Secrets (NEVER commit) ----------
+.env
+.env.*
+!.env.example
+_env
+*.key
+*.pem
+
+# ---------- Local databases / chat history ----------
+chatbot.db
+chatbot.db-shm
+chatbot.db-wal
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------- Vector stores / caches ----------
+*.faiss
+*.pkl
+faiss_index/
+.cache/
+.huggingface/
+
+# ---------- Sample / large documents ----------
+islr.pdf
+uploads/
+*.pdf
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---------- Virtual environments ----------
+myenv/
+venv/
+env/
+.venv/
+
+# ---------- Streamlit ----------
+.streamlit/secrets.toml
+
+# ---------- IDE / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
