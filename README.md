@@ -20,20 +20,16 @@ This repo is the final result of my LangGraph learning journey – every stage o
 - ⚡ **Free-tier stack** – Groq (LLM) + HuggingFace (embeddings), no paid API needed
 
 ---
-
 ## 📸 Output Screenshots
 
 ### Tarka AI – Chat UI with sidebar history
 
-[![Tarka AI chat](tarka chat1.png)](tarka chat1.png)
+[![Tarka AI chat](tarka-chat1.png)](tarka-chat1.png)
 
 ### Chat history, rename / delete menu and long answers
 
-[![Tarka AI history](tarka chat2.png)](tarka chat2.png)
+[![Tarka AI history](tarka-chat2.png)](tarka-chat2.png)
 
-### Running the app locally (VS Code + Streamlit)
-
-[![Run in VS Code](screenshots/run-in-vscode.png)](screenshots/run-in-vscode.png)
 
 ---
 
