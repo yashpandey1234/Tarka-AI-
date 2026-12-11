@@ -1,10 +1,21 @@
-# ⚛️ Tarka AI – The Think Hub
+# ⚛️ Tarka AI – The Think Hub 
+
+
 
 **Think Smarter. Discover Deeper.**
 
 Tarka AI is a multi-utility AI chatbot built with **LangGraph + LangChain + Streamlit**. It remembers every conversation, can chat with your **PDFs (RAG)**, search the web, check stock prices, do calculations, and connect to external tools through **MCP**.
 
 This repo is the final result of my LangGraph learning journey – every stage of the chatbot (basic → streaming → multi-thread → database → tools → MCP → RAG) is kept as a separate file so you can see how it grew.
+
+
+## 🌐 Live Demo
+
+🚀 **Try Tarka AI Live:** [https://yashtarkabot.streamlit.app/](https://yashtarkabot.streamlit.app/)
+
+Experience Tarka AI directly in your browser without installing anything locally. Explore its AI-powered conversational capabilities, persistent chat history, PDF-based question answering (RAG), web search, stock price lookup, calculations, and MCP tool integration.
+
+**Think Smarter. Discover Deeper.**
 
 
 ---
